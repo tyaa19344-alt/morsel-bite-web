@@ -1,26 +1,74 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f2e8;
+  --foreground: #191c1b;
+  --surface: #ffffff;
+  --surface-soft: #fcfbf7;
+  --border-warm: #e6e0ce;
+  --brand-cream: #f5f2e8;
+  --brand-forest: #1e4618;
+  --brand-forest-hover: #153411;
+  --brand-forest-accent: #2e6f40;
+  --brand-forest-soft: #eef2eb;
+  --brand-terracotta: #a86e4e;
+  --brand-terracotta-hover: #8f5b3f;
+  --brand-terracotta-soft: #f5eae2;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-border-warm: var(--border-warm);
+
+  --color-cream: #f5f2e8;
+  --color-cream-elevated: #fcfbf7;
+  --color-cream-muted: #eae4d3;
+  --color-cream-border: #e6e0ce;
+
+  --color-forest: #1e4618;
+  --color-forest-hover: #153411;
+  --color-forest-accent: #2e6f40;
+  --color-forest-soft: #eef2eb;
+  --color-sage: #a5b68d;
+
+  --color-terracotta: #a86e4e;
+  --color-terracotta-hover: #8f5b3f;
+  --color-terracotta-soft: #f5eae2;
+
+  --color-ink: #191c1b;
+  --color-ink-muted: #5a6358;
+
+  --color-amber-soft: #fef3c7;
+  --color-amber-ink: #855300;
+  --color-danger-soft: #ffdad6;
+  --color-danger-ink: #ba1a1a;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), var(--font-poppins), ui-sans-serif, sans-serif;
+  --font-accent: var(--font-poppins), var(--font-inter), ui-sans-serif, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background-color: #1e4618;
+  color: #f5f2e8;
 }
